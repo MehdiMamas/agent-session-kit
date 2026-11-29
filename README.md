@@ -1,5 +1,8 @@
 # Agent Session Kit
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/agent-session-kit/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/agent-session-kit)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17262/badge)](https://www.bestpractices.dev/projects/17262)
+
 **Window-scoped AI agent sessions and persistent history for Cursor.**
 
 Agent Session Kit is an independent, open-source project exploring a VS Code-compatible extension that works inside **Cursor**, alongside the official **Claude Code** installation. It is designed around a clear lifecycle promise: when a Cursor window closes, every process **started and owned by this extension** stops, while chats and change history remain available for deliberate reopening.
