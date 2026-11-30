@@ -70,7 +70,7 @@
   "test_most_status": "Unmet",
   "test_most_justification": "The repository has no code and no automated tests.",
   "test_continuous_integration_status": "Unmet",
-  "test_continuous_integration_justification": "The repository has no CI workflows.",
+  "test_continuous_integration_justification": "CI runs on every pull request (lint workflow: actionlint and JSON checks, https://github.com/MehdiMamas/agent-session-kit/actions), but there is no source code or automated test suite for it to run yet.",
   "test_policy_status": "Unmet",
   "test_policy_justification": "No written policy that new functionality gets tests.",
   "tests_are_added_status": "Unmet",
