@@ -1,6 +1,7 @@
 # Agent Session Kit
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/agent-session-kit/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/agent-session-kit)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17262/badge)](https://www.bestpractices.dev/projects/17262)
 
 **Window-scoped AI agent sessions and persistent history for Cursor.**
 
